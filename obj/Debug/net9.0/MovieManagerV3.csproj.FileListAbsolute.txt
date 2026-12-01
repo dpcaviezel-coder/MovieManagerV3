@@ -1,0 +1,14 @@
+C:\Users\dpcav\source\MyProjects\MovieManagerV3\MovieManagerV3\bin\Debug\net9.0\MovieManagerV3.exe
+C:\Users\dpcav\source\MyProjects\MovieManagerV3\MovieManagerV3\bin\Debug\net9.0\MovieManagerV3.deps.json
+C:\Users\dpcav\source\MyProjects\MovieManagerV3\MovieManagerV3\bin\Debug\net9.0\MovieManagerV3.runtimeconfig.json
+C:\Users\dpcav\source\MyProjects\MovieManagerV3\MovieManagerV3\bin\Debug\net9.0\MovieManagerV3.dll
+C:\Users\dpcav\source\MyProjects\MovieManagerV3\MovieManagerV3\bin\Debug\net9.0\MovieManagerV3.pdb
+C:\Users\dpcav\source\MyProjects\MovieManagerV3\MovieManagerV3\obj\Debug\net9.0\MovieManagerV3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dpcav\source\MyProjects\MovieManagerV3\MovieManagerV3\obj\Debug\net9.0\MovieManagerV3.AssemblyInfoInputs.cache
+C:\Users\dpcav\source\MyProjects\MovieManagerV3\MovieManagerV3\obj\Debug\net9.0\MovieManagerV3.AssemblyInfo.cs
+C:\Users\dpcav\source\MyProjects\MovieManagerV3\MovieManagerV3\obj\Debug\net9.0\MovieManagerV3.csproj.CoreCompileInputs.cache
+C:\Users\dpcav\source\MyProjects\MovieManagerV3\MovieManagerV3\obj\Debug\net9.0\MovieManagerV3.dll
+C:\Users\dpcav\source\MyProjects\MovieManagerV3\MovieManagerV3\obj\Debug\net9.0\refint\MovieManagerV3.dll
+C:\Users\dpcav\source\MyProjects\MovieManagerV3\MovieManagerV3\obj\Debug\net9.0\MovieManagerV3.pdb
+C:\Users\dpcav\source\MyProjects\MovieManagerV3\MovieManagerV3\obj\Debug\net9.0\MovieManagerV3.genruntimeconfig.cache
+C:\Users\dpcav\source\MyProjects\MovieManagerV3\MovieManagerV3\obj\Debug\net9.0\ref\MovieManagerV3.dll
